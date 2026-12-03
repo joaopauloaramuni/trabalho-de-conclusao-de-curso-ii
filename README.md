@@ -760,15 +760,15 @@ O pacote de replicação deste trabalho encontra-se disponível em:
 
 -----
 
-# Bancas
+#### Bancas
 
-## Participação em bancas de trabalhos de conclusão
+##### Participação em bancas de trabalhos de conclusão
 
-## Mestrado
+##### Mestrado
 
 1. MAIA, L. C. G.; PARREIRAS, F. S.; ARAMUNI, J. P. C.; BRANDAO, W. C.. Participação em banca de Lucas Romualdo Fernandes de Sá. Mineração de Emoções em Textos: Um Estudo Aplicado Sobre as Interações de Programadores em Comunidade On-line de Perguntas e Respostas. 2018. Dissertação (Mestrado em Sistemas de Informação e Gestão do Conhecimento) - Universidade FUMEC.
 
-## Trabalhos de conclusão de curso de graduação
+##### Trabalhos de conclusão de curso de graduação
 
 1. XAVIER JUNIOR, J. L. P.; ARAMUNI, J. P. C.; SEUFITELLI, D. B.. Participação em banca de Pedro de Barros Alves. Caracterização das Ferramentas Open-source de reprogramação de Unidades de Controle Eletrônico no GitHub. 2026. Trabalho de Conclusão de Curso (Graduação em Engenharia de Software) - Pontifícia Universidade Católica de Minas Gerais.
 
@@ -954,7 +954,7 @@ O pacote de replicação deste trabalho encontra-se disponível em:
 
 -----
 
-**Pré-bancas de projetos de TCC I**
+##### Pré-bancas de projetos de TCC I
 
 1. TAVARES, C. S.; SEUFITELLI, D. B.; SOUZA, J. G. R.; CARDOSO, L. V.; ARAMUNI, J. P. C.. Participação em pré-banca de Igor Pinheiro dos Santos e Vinícius Gonzaga Guilherme.Sistema de Gestão da Barberia The Olive. 2025. Projeto de TCC I. Trabalho de Conclusão de Curso (Graduação em Engenharia de Software) - Pontifícia Universidade Católica de Minas Gerais.
 
